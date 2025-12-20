@@ -27,9 +27,13 @@ If you enjoy the repository, please give my repo a star ⭐ ⬆️.
 
 ## Run
 Tested on Python 3.11.8 and Windows 10 OS.
-Clone the repository, and use uv to install depencencies, then
+
+Clone the repository first, then use uv to run it (uv will automatically install everythin).
+```bash
+git clone https://github.com/eagletang/SimpleMol
 cd SimpleMol
 uv run SimpleMol.py
+```
 
 Acknowledgments
 ---------------
